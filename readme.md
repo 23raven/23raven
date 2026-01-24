@@ -1,1 +1,1 @@
-hello world
+consistency | anti-perfectionism | discipline
