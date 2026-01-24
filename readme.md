@@ -1,1 +1,1 @@
-consistency | anti-perfectionism | discipline
+consistency  anti-perfectionism  discipline
