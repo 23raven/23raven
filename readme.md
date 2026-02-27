@@ -1,1 +1,1 @@
-consistency  anti-perfectionism  discipline
+wanna be like zywoo
