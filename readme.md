@@ -1,1 +1,1 @@
-wanna be like zywoo
+Wanna be like ZywOo
