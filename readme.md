@@ -1,1 +1,1 @@
-Wanna be like ZywOo
+play it like ZywOo
